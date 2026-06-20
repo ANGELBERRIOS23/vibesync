@@ -348,6 +348,11 @@ hr{border:0;border-top:1px solid #30363d;margin:22px 0}
 .aihdr{font-weight:700;color:#2dd4bf;margin-bottom:6px}
 .aicmd{display:block;background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px;
 font-size:12px;color:#e6edf3;margin:8px 0;white-space:pre-wrap;word-break:break-word}
+.cmd{position:relative;background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px 70px 10px 10px;
+margin:6px 0;text-align:left}
+.cmd code{background:none;padding:0;color:#e6edf3;white-space:pre-wrap;word-break:break-all}
+.cmdcopy{position:absolute;top:8px;right:8px;background:#2dd4bf;color:#08240f;border:0;border-radius:6px;
+padding:4px 10px;font-size:11px;font-weight:700;cursor:pointer}
 </style></head><body><div class="card">
 <div class="dia"></div>
 <h1>Te invitaron a colaborar</h1>
@@ -367,16 +372,19 @@ font-size:12px;color:#e6edf3;margin:8px 0;white-space:pre-wrap;word-break:break-
 <p class="mut small">Los botones de IDE requieren la extensión VibeSync (<b>próximamente</b> en
 Open VSX / Marketplace).</p>
 <hr>
-<p class="mut small"><b>Funciona ya — en cualquier SO, solo necesitas Python.</b> Un comando:</p>
-<p class="small" style="text-align:left">macOS / Linux<br>
-<code>curl -fsSL {{HOST}}/join/{{CODE}}/client.py | python3 -</code></p>
-<p class="small" style="text-align:left">Windows (PowerShell)<br>
-<code>irm {{HOST}}/join/{{CODE}}/client.py | python -</code></p>
-<p class="mut small">Descarga el proyecto y deja la conexión lista en <code>.vibesync.json</code>.</p>
+<p class="mut small"><b>Funciona ya — en cualquier SO, solo necesitas Python.</b> Un comando (usa el botón <b>Copiar</b>, copia el comando completo):</p>
+<p class="small mut" style="text-align:left;margin:6px 0 0">macOS / Linux</p>
+<div class="cmd"><button class="cmdcopy" onclick="cpc(this)">Copiar</button><code>curl -fsSL {{HOST}}/join/{{CODE}}/client.py | python3 -</code></div>
+<p class="small mut" style="text-align:left;margin:10px 0 0">Windows (PowerShell)</p>
+<div class="cmd"><button class="cmdcopy" onclick="cpc(this)">Copiar</button><code>irm {{HOST}}/join/{{CODE}}/client.py | python -</code></div>
+<p class="mut small">Baja el proyecto + el conector y <b>auto-configura el MCP</b> de tu IDE (no copias tokens a mano).</p>
 <script>
 function vsCopy(){var t=document.getElementById('aicmd').innerText;
 navigator.clipboard.writeText(t).then(function(){var b=document.querySelector('.aibox button');
 b.textContent='✅ ¡Copiado! Pégalo en tu IA';setTimeout(function(){b.textContent='📋 Copiar para mi IA'},1800);});}
+function cpc(b){var t=b.parentElement.querySelector('code').innerText;
+navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent='✅ copiado';
+setTimeout(function(){b.textContent=o;},1500);});}
 </script>
 </div></body></html>"""
 
