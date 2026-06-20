@@ -17,7 +17,7 @@ trabajando los mismos repos a la vez — en tiempo real, sin pisarse, y en **tu*
 </div>
 
 > **Powered by VibeSync — creado originalmente por Angel Berrios.**
-> https://github.com/angelberrios/vibesync — *(atribución obligatoria, ver [§ Atribución](#-atribución-obligatoria))*
+> https://github.com/ANGELBERRIOS23/vibesync — *(atribución obligatoria, ver [§ Atribución](#-atribución-obligatoria))*
 
 ---
 

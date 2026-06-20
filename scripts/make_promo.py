@@ -145,7 +145,7 @@ def frame(i):
         ctext(196, "La próxima era del vibecoding en equipo", big, TXT)
         ctext(236, "está aquí.", big, TEAL)
         ctext(292, "Multiplayer para agentes de IA · Self-hosted · MCP-native", med, MUT)
-        ctext(330, "github.com/angelberrios/vibesync", body, clerp(MUT, TEAL, 0.6))
+        ctext(330, "github.com/ANGELBERRIOS23/vibesync", body, clerp(MUT, TEAL, 0.6))
         img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
     return img
 

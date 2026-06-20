@@ -5,7 +5,7 @@ inyección vía dependencias. Expone ``app`` (para ``uvicorn vibesync.main:app``
 y ``run()`` (script ``vibesync``).
 
 Powered by VibeSync — creado originalmente por Angel Berrios.
-https://github.com/angelberrios/vibesync
+https://github.com/ANGELBERRIOS23/vibesync
 (Aviso de atribución exigido por la AGPLv3 §7(b); no eliminar.)
 """
 from __future__ import annotations

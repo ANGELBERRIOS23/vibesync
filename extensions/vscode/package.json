@@ -6,7 +6,7 @@
   "publisher": "angelberrios",
   "license": "AGPL-3.0-or-later",
   "icon": "icon.png",
-  "repository": { "type": "git", "url": "https://github.com/angelberrios/vibesync" },
+  "repository": { "type": "git", "url": "https://github.com/ANGELBERRIOS23/vibesync" },
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Other", "SCM Providers"],
   "keywords": ["mcp", "ai agents", "collaboration", "live share", "vibesync"],

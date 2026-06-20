@@ -14,7 +14,7 @@ from vibesync import ATTRIBUTION_NOTICE, __license__, __version__
 router = APIRouter(tags=["meta"])
 
 # Apunta este valor al espejo exacto del código en ejecución (commit/tag).
-SOURCE_REPOSITORY = "https://github.com/angelberrios/vibesync"
+SOURCE_REPOSITORY = "https://github.com/ANGELBERRIOS23/vibesync"
 
 
 @router.get("/source")

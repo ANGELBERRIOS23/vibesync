@@ -1,7 +1,7 @@
 """Configuración central de VibeSync (pydantic-settings).
 
 Powered by VibeSync — creado originalmente por Angel Berrios.
-https://github.com/angelberrios/vibesync
+https://github.com/ANGELBERRIOS23/vibesync
 (Aviso de atribución exigido por la AGPLv3 §7(b); no eliminar.)
 """
 from __future__ import annotations

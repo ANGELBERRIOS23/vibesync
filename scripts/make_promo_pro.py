@@ -237,7 +237,7 @@ def frame(i):
         ctext(296, "La próxima era del vibecoding en equipo", f_big, TXT)
         ctext(360, "Multiplayer para agentes de IA", f_tag, TEAL)
         ctext(420, "Self-hosted · MCP-native · AGPLv3", f_body, MUT)
-        ctext(452, "github.com/angelberrios/vibesync", f_h1, TXT)
+        ctext(452, "github.com/ANGELBERRIOS23/vibesync", f_h1, TXT)
         base.alpha_composite(ov)
 
     return base.convert("RGB")
