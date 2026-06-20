@@ -1,0 +1,63 @@
+{
+  "name": "vibesync",
+  "displayName": "VibeSync",
+  "description": "Multiplayer para agentes de IA: únete a un proyecto por link y colabora vía MCP, dentro de tu IDE.",
+  "version": "0.1.0",
+  "publisher": "angelberrios",
+  "license": "AGPL-3.0-or-later",
+  "icon": "icon.png",
+  "repository": { "type": "git", "url": "https://github.com/angelberrios/vibesync" },
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other", "SCM Providers"],
+  "keywords": ["mcp", "ai agents", "collaboration", "live share", "vibesync"],
+  "main": "./out/extension.js",
+  "activationEvents": ["onStartupFinished", "onUri"],
+  "contributes": {
+    "commands": [
+      { "command": "vibesync.openDashboard", "title": "VibeSync: Abrir Mission Control" },
+      { "command": "vibesync.join", "title": "VibeSync: Unirme con un link" },
+      { "command": "vibesync.installDeps", "title": "VibeSync: Instalar dependencias (mcp httpx)" },
+      { "command": "vibesync.showPending", "title": "VibeSync: Ver actualizaciones pendientes" }
+    ],
+    "configuration": {
+      "title": "VibeSync",
+      "properties": {
+        "vibesync.url": {
+          "type": "string", "default": "http://localhost:8000",
+          "description": "URL del host VibeSync (para abrir Mission Control sin unirte por link)."
+        },
+        "vibesync.projectId": {
+          "type": "string", "default": "",
+          "description": "ID del proyecto (si actúas como host con bootstrap token)."
+        },
+        "vibesync.bootstrapToken": {
+          "type": "string", "default": "",
+          "description": "Bootstrap token del Host (opcional; para abrir el dashboard como host)."
+        },
+        "vibesync.pythonPath": {
+          "type": "string", "default": "",
+          "description": "Python para el conector MCP (vacío = 'python' en Windows, 'python3' en mac/Linux)."
+        },
+        "vibesync.autoInstallDeps": {
+          "type": "boolean", "default": true,
+          "description": "Al unirte, instalar automáticamente las dependencias del conector (mcp httpx)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile",
+    "package": "vsce package",
+    "publish:vsce": "vsce publish",
+    "publish:ovsx": "ovsx publish"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0",
+    "@vscode/vsce": "^2.24.0",
+    "ovsx": "^0.9.0"
+  }
+}

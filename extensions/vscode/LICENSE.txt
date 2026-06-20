@@ -1,0 +1,14 @@
+VibeSync VS Code extension
+Copyright (C) 2026 Angel Berrios
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version, WITH the Section 7 Additional Terms (mandatory attribution) of
+the VibeSync project.
+
+The full license text is in the project root LICENSE:
+https://github.com/angelberrios/vibesync/blob/main/LICENSE
+
+Powered by VibeSync — creado originalmente por Angel Berrios.
+(Aviso de atribución exigido por la AGPLv3 §7(b); no eliminar.)

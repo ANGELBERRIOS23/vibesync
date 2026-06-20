@@ -1,0 +1,32 @@
+# Entorno
+.env
+.env.*
+!.env.example
+LICENSE.full
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Datos locales / auditoría
+*.log
+data/
+audit/*.jsonl
+
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
+
+# Artefactos de build / dependencias JS
+node_modules/
+extensions/vscode/out/
+*.vsix

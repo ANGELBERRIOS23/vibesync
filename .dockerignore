@@ -1,0 +1,25 @@
+# Evita filtrar secretos y engordar el contexto de build (importante en Easypanel)
+.env
+.env.*
+!.env.example
+LICENSE.full
+
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+*.egg-info
+.mypy_cache
+.ruff_cache
+.pytest_cache
+
+audit/
+*.log
+
+tests/
+docs/
+.idea
+.vscode
+.DS_Store
